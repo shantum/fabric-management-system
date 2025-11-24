@@ -1,0 +1,5 @@
+sku,name,mainProductName,color,size,fabricCode,consumption
+PROD-001,Summer Dress White S,Summer Dress,White,S,COT-60-WHT,2.5
+PROD-002,Linen Shirt Beige M,Linen Shirt,Beige,M,LIN-BL-NAT,1.8
+PROD-003,Silk Scarf Red,Silk Scarf,Red,OneSize,SLK-001,0.8
+PROD-004,Partial Data Product,,,L,,COT-60-WHT,
